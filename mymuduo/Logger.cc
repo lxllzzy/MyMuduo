@@ -31,5 +31,5 @@ void Logger::log(std::string msg) {
             break;
     }
 
-    std:: cout << Timestamp(time(NULL)).now().toString() << std::endl; 
+    std:: cout << Timestamp::now().toString() << std::endl; 
 }

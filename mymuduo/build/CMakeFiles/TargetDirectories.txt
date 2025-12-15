@@ -1,3 +1,0 @@
-/home/muchen/item/mymuduo/build/CMakeFiles/mymuduo.dir
-/home/muchen/item/mymuduo/build/CMakeFiles/edit_cache.dir
-/home/muchen/item/mymuduo/build/CMakeFiles/rebuild_cache.dir

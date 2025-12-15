@@ -1,0 +1,4 @@
+/home/ubuntu/item/MyMuduo/test/muduo/build/CMakeFiles/server.dir
+/home/ubuntu/item/MyMuduo/test/muduo/build/CMakeFiles/client.dir
+/home/ubuntu/item/MyMuduo/test/muduo/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/item/MyMuduo/test/muduo/build/CMakeFiles/rebuild_cache.dir
